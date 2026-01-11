@@ -1,0 +1,14 @@
+{
+  "channels": [36,40,44,48,149,153,157,161,86],
+  "apList": [
+    {"apId":"AP-A","coordinate":[0,0]},
+    {"apId":"AP-B","coordinate":[15,0]},
+    {"apId":"AP-C","coordinate":[0,15]}
+  ],
+  "robotList": [
+    {"robotId":"62","channel":86,"coordinate":[1,2]},
+    {"robotId":"21","channel":36,"coordinate":[3,2]},
+    {"robotId":"07","channel":44,"coordinate":[9,9],"rssiByChannel":{"36":-63,"40":-61,"44":-60,"48":-62,"149":-68,"153":-70,"157":-69,"161":-68,"86":-65}},
+    {"robotId":"88","channel":161,"coordinate":[2,2]}
+  ]
+}
